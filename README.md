@@ -9,6 +9,7 @@
 **Highest-Value Contributions:** Real experimental data & validated TBR numbers (see `docs/HIGHEST_VALUE_CONTRIBUTIONS.md`)
 
 **Parent:** [Ra-Thor](https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor)  
+**Related archive (not a baseline):** [Ra-Thor-Cernohajev-GCD-Archive](https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor-Cernohajev-GCD-Archive) — historical GCD / TYS notes. Do not import 2000 atm, 16.65 T-derivation, or n_e headlines as design numbers.  
 **Contact:** info@Rathor.ai  
 **License:** AG-SML v1.0
 
